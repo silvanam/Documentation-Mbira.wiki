@@ -9,6 +9,6 @@ To get started,
 5. Click on *Create Project*
 
 
-Now you're ready to start adding content by creating **Exhibits**, **Locations**, and **Areas**.
+Now you're ready to start adding content by creating [Exhibits](https://github.com/silvanam/Documentation-Mbira/wiki/Creating-a-new-Exhibit), **Locations**, and **Areas**.
 
 
