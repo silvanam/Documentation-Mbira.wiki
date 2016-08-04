@@ -1,3 +1,5 @@
-# What is MBira
+## What is MBira?
 
-MBira is an way to create digital heritage experiences. It's very cool.
+MBira is an authoring tool for the creation and management of digital heritage experiences. 
+
+## List of things MBira can do
